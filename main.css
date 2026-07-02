@@ -1,0 +1,38 @@
+/*hoja de estilos css*/
+
+/*tipos de selectores*/
+
+/*selector de etiqueta*/
+h1 {
+/*propiedad: valor*/
+    color: #ff0000; /*cambio color letra*/
+    background-color: #deb887;
+}
+ body {
+
+    background-color: #7fffd4;
+ }
+/* selector de clase*/
+
+
+/*sirven para generar clase con las propiedades deseadas*/
+/*esto se puede usar en elementos que tengan una clase*/
+.tipo-de-letra{
+ font-family: Arial, Helvetica, sans-serif;
+ font-size: 20px; /*tamaño de letra*/
+
+
+}
+
+/*selector de id*/
+
+/*se pueden utilizar solo en un elemento de la pagina*/
+#titulo-principal {
+color:#f5f5dc
+}
+
+#contenedor {
+    display: flex;
+    justify-content: center;
+
+}

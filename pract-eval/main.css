@@ -1,0 +1,50 @@
+/*modelo de cajas*/
+/**/
+
+.shrek {
+    width: 200px;
+    height: auto;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid red;
+}
+.mclovin {
+   width: 200px;
+    height: auto;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid blue
+
+}
+
+.botones-header {
+
+  background-color: #d2f4fd;
+
+  border: 2px solid black;
+  border-radius: 10px;
+
+  height: 30px;
+  padding: 10px;
+}
+
+.botones-header:hover {
+  background-color: #b0eeff;
+  cursor: pointer;
+}
+
+header{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li{
+    list-style: none;
+}
+
+
+.contenedor-lista{
+display: flex;
+gap: 20px;
+
+}
